@@ -59,3 +59,4 @@ app.listen(PORT, () => {
   callAll(); // immediate call
   setInterval(callAll, FIVE_MIN); // scheduled calls
 });
+//AUTO
